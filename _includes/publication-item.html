@@ -6,7 +6,6 @@
   {% if post.authors %}<div class="pub-item__authors">{{ post.authors }}</div>{% endif %}
   <div class="pub-item__venue">
     <i>{{ post.venue }}</i>{% if post.volume %} {{ post.volume }}{% endif %}, {{ post.date | date: "%Y" }}
-    {% if post.paperurl %}<a class="pub-item__link" href="{{ post.paperurl }}">[Paper]</a>{% endif %}
     {% if post.codeurl %}<a class="pub-item__link" href="{{ post.codeurl }}">[Code]</a>{% endif %}
   </div>
   {% if post.excerpt %}

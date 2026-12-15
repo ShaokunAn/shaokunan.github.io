@@ -10,57 +10,34 @@ var $btn = $('#site-nav button');
 var $vlinks = $('#site-nav .visible-links');
 var $hlinks = $('#site-nav .hidden-links');
 
-var breaks = [];
-
 function updateNav() {
 
-  var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
+  // Recompute from scratch each time: put every hidden link back, then
+  // move links out from the end only while the visible list overflows.
+  $hlinks.children().appendTo($vlinks);
+  $btn.addClass('hidden');
+  $hlinks.addClass('hidden');
+  $btn.removeClass('close');
 
-  // The visible list is overflowing the nav
-  if($vlinks.width() > availableSpace) {
-
-    // Record the width of the list
-    breaks.push($vlinks.width());
-
-    // Move item to the hidden list
-    $vlinks.children('*:not(.masthead__menu-item--lg)').last().prependTo($hlinks);
-
-    // Show the dropdown btn
-    if($btn.hasClass('hidden')) {
-      $btn.removeClass('hidden');
-    }
-
-  // The visible list is not overflowing
-  } else {
-
-    // There is space for another item in the nav
-    if(availableSpace > breaks[breaks.length-1]) {
-
-      // Move the item to the visible list
-      $hlinks.children().first().appendTo($vlinks);
-      breaks.pop();
-    }
-
-    // Hide the dropdown btn if hidden list is empty
-    if(breaks.length < 1) {
-      $btn.addClass('hidden');
-      $hlinks.addClass('hidden');
-    }
+  var count = 0;
+  while ($vlinks.width() > $nav.width() - ($btn.hasClass('hidden') ? 0 : $btn.width() + 30)) {
+    var $last = $vlinks.children('*:not(.masthead__menu-item--lg)').last();
+    if (!$last.length) break;
+    $last.prependTo($hlinks);
+    $btn.removeClass('hidden');
+    count++;
   }
 
-  // Keep counter updated
-  $btn.attr("count", breaks.length);
-
-  // Recur if the visible list is still overflowing the nav
-  if($vlinks.width() > availableSpace) {
-    updateNav();
-  }
-
+  $btn.attr("count", count);
 }
 
 // Window listeners
 
 $(window).resize(function() {
+  updateNav();
+});
+
+$(window).on('load', function() {
   updateNav();
 });
 
