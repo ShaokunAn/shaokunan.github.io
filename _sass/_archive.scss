@@ -267,3 +267,17 @@
     p { margin: 0.3em 0 0; font-size: 0.95em; }
   }
 }
+
+/* Single-page home sections */
+.home-section {
+  scroll-margin-top: 80px;
+  margin-top: 2em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid $border-color;
+}
+.page__content > .home-section:first-child { margin-top: 0; }
+.pub-category {
+  margin-top: 1.5em;
+  font-size: 1.1em;
+  color: $gray;
+}
