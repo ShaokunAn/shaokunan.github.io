@@ -7,5 +7,5 @@ date: 2026-04-30
 venue: 'bioRxiv'
 paperurl: 'https://doi.org/10.64898/2026.04.22.720136'
 citation: 'An, S., Keller, M., Gehlenborg, N., & Hemberg, M. (2026). SpatialQuery: scalable discovery and molecular characterization of multicellular motifs from spatial omics data. bioRxiv. https://doi.org/10.64898/2026.04.22.720136'
-category: journal
+category: preprints
 ---
