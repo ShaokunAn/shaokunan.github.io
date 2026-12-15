@@ -9,7 +9,21 @@ redirect_from:
 
 <h2 id="about" class="home-section">About</h2>
 
-I am a post-doc at Brigham and Women's Hospital, Harvard Medical School, working with Prof. [Martin Hemberg](https://hemberg-lab.github.io). My research aims to develop computational methods to analyze the dynamic and regulatory mechanisms underlying diseases and differential responses to perturbations using high-throughput single-cell data.
+I am a post-doc at Brigham and Women's Hospital, Harvard Medical School, working with Prof. [Martin Hemberg](https://hemberg-lab.github.io). I develop computational methods that combine machine learning, causal modeling and statistics to analyze high-dimensional single-cell and spatial omics data. My goal is to understand the dynamic and regulatory mechanisms underlying diseases, and how cells, particularly immune cells, respond differently to perturbations and treatments.
+
+My current work focuses on two directions:
+
+* **Perturbation responses.** Modeling cell-state-specific effects of external stimuli and genetic perturbations, including causality-aware generative modeling of treatment effects (scCausalVI) and efficient prediction of combinatorial perturbation responses (GAIN).
+* **Spatial omics.** Discovering recurrent multicellular motifs in tissues and characterizing the molecular programs associated with them (SpatialQuery).
+
+I received my Ph.D. in Systems Science from the Academy of Mathematics and Systems Science, Chinese Academy of Sciences, where I worked on visualization and trajectory inference for single-cell RNA-seq data (TSEE, DensityPath, D-EE) and on statistical models for biological sequences.
+
+<h2 id="cv" class="home-section">CV</h2>
+
+### Education
+
+* Ph.D. in Systems Science, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, 2023
+* B.S. in Mathematics, School of Mathematics, Southeast University, 2018
 
 <h2 id="publications" class="home-section">Publications</h2>
 
@@ -18,14 +32,3 @@ I am a post-doc at Brigham and Women's Hospital, Harvard Medical School, working
 {% endif %}
 
 {% include publications-list.html %}
-
-<h2 id="cv" class="home-section">CV</h2>
-
-### Research Interests
-
-My research focuses on the development of computational methods, incorporating machine learning and statistical techniques to analyze high-dimensional single-cell and spatial transcriptomics data. By uncovering the underlying dynamics and mechanisms, I'm particularly interested in exploring how the immune system responds to perturbations and treatments, aiming to provide deeper insights into disease processes and therapeutic outcomes.
-
-### Education
-
-* Ph.D. in Systems Science, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, 2023
-* B.S. in Mathematics, School of Mathematics, Southeast University, 2018
