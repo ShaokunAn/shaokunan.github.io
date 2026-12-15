@@ -1,0 +1,11 @@
+{%- for category in site.publication_category -%}
+{%- assign title_shown = false -%}
+{%- for post in site.publications reversed -%}
+{%- if post.category != category[0] -%}{%- continue -%}{%- endif -%}
+{%- unless title_shown -%}
+<h3 class="pub-category">{{ category[1].title }}</h3>
+{%- assign title_shown = true -%}
+{%- endunless -%}
+{% include publication-item.html %}
+{%- endfor -%}
+{%- endfor -%}
