@@ -243,3 +243,27 @@
     }
   }
 }
+
+/* Publication list */
+.pub-item {
+  margin-bottom: 1.4em;
+  font-size: 0.9em;
+  line-height: 1.5;
+
+  &__title {
+    font-family: $sans-serif-narrow;
+    font-weight: bold;
+    font-size: 1.05em;
+    a { text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  }
+  &__authors { color: $dark-gray; }
+  &__venue { color: $gray; }
+  &__link { margin-left: 0.4em; }
+  &__summary {
+    margin-top: 0.2em;
+    color: $dark-gray;
+    summary { cursor: pointer; color: $gray; font-size: 0.85em; }
+    p { margin: 0.3em 0 0; font-size: 0.95em; }
+  }
+}

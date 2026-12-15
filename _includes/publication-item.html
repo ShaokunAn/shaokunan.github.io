@@ -1,0 +1,15 @@
+{% include base_path %}
+<div class="pub-item">
+  <div class="pub-item__title">
+    <a href="{% if post.paperurl %}{{ post.paperurl }}{% else %}{{ base_path }}{{ post.url }}{% endif %}">{{ post.title }}</a>
+  </div>
+  {% if post.authors %}<div class="pub-item__authors">{{ post.authors }}</div>{% endif %}
+  <div class="pub-item__venue">
+    <i>{{ post.venue }}</i>{% if post.volume %} {{ post.volume }}{% endif %}, {{ post.date | date: "%Y" }}
+    {% if post.paperurl %}<a class="pub-item__link" href="{{ post.paperurl }}">[Paper]</a>{% endif %}
+    {% if post.codeurl %}<a class="pub-item__link" href="{{ post.codeurl }}">[Code]</a>{% endif %}
+  </div>
+  {% if post.excerpt %}
+  <details class="pub-item__summary"><summary>Summary</summary>{{ post.excerpt | markdownify }}</details>
+  {% endif %}
+</div>
