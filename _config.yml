@@ -10,8 +10,8 @@
 locale                   : "en-US"
 title                    : "Shaokun An / Post-doc"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "personal description"
+name                     : &name "Shaokun An"
+description              : &description "Shaokun An, postdoc at Brigham and Women's Hospital and Harvard Medical School, developing computational methods for single-cell and spatial omics data."
 url                      : https://shaokunan.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ShaokunAn/shaokunan.github.io"
@@ -82,6 +82,8 @@ publication_category:
     title: 'Journal Articles'
   conferences:
     title: 'Conference Papers'
+  preprints:
+    title: 'Preprints'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"

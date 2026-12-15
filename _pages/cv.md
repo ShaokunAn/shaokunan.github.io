@@ -14,5 +14,5 @@ My research focuses on the development of computational methods, incorporating m
 
 Education
 ======
-* Ph.D in Systems Science, Academy of Mathematics and Systems Science, Chinese Academy of Sciences 2023
-* B.S. in School of Mathematics, Southeast University, 2018
+* Ph.D. in Systems Science, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, 2023
+* B.S. in Mathematics, School of Mathematics, Southeast University, 2018
