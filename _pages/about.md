@@ -11,10 +11,7 @@ redirect_from:
 
 I am a post-doc at Brigham and Women's Hospital, Harvard Medical School, working with Prof. [Martin Hemberg](https://hemberg-lab.github.io). I develop computational methods that combine machine learning, causal modeling and statistics to analyze high-dimensional single-cell and spatial omics data. My goal is to understand the dynamic and regulatory mechanisms underlying diseases, and how cells, particularly immune cells, respond differently to perturbations and treatments.
 
-My current work focuses on two directions:
-
-* **Perturbation responses.** Modeling cell-state-specific effects of external stimuli and genetic perturbations, including causality-aware generative modeling of treatment effects (scCausalVI) and efficient prediction of combinatorial perturbation responses (GAIN).
-* **Spatial omics.** Discovering recurrent multicellular motifs in tissues and characterizing the molecular programs associated with them (SpatialQuery).
+My current work focuses on modeling how cells respond to perturbations and on characterizing the spatial organization of tissues and its molecular programs.
 
 I received my Ph.D. in Systems Science from the Academy of Mathematics and Systems Science, Chinese Academy of Sciences, where I worked on visualization and trajectory inference for single-cell RNA-seq data (TSEE, DensityPath, D-EE) and on statistical models for biological sequences.
 
